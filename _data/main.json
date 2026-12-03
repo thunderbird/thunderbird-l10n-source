@@ -8757,6 +8757,7 @@
     "send-error-smtp-unknown-server",
     "send-error-smtp-request-refused",
     "send-error-smtp-interrupted",
+    "smtp-delivery-unconfirmed",
     "send-error-smtp-timeout",
     "send-error-title",
     "send-progress-assembling-mail-information",
