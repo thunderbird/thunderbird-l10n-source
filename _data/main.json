@@ -8299,7 +8299,8 @@
     "calendar-description-redo.aria-label",
     "calendar-event-add-guests",
     "calendar-event-add-guests-expand-icon.alt",
-    "calendar-event-guests-invited"
+    "calendar-event-guests-invited",
+    "calendar-event-create-edit-location-label"
   ],
   "mail/messenger/certError.ftl": [
     "cert-error-domain-mismatch",
