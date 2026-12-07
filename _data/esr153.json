@@ -10912,6 +10912,7 @@
     "policy-DisableFeedbackCommands",
     "policy-DisableForgetButton",
     "policy-DisableFormHistory",
+    "policy-DisableMacOSUserPolicies",
     "policy-DisableMasterPasswordCreation",
     "policy-DisablePasswordReveal",
     "policy-DisableProfileImport",
