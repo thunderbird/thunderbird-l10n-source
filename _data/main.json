@@ -9551,7 +9551,10 @@
   ],
   "mail/messenger/oauth.ftl": [
     "oauth-reauthorize-title",
-    "oauth-reauthorize-description"
+    "oauth-reauthorize-description",
+    "oauth-waiting-for-browser",
+    "oauth-signed-in",
+    "oauth-sign-in-timed-out"
   ],
   "mail/messenger/oauthResultPage.ftl": [
     "oauth-result-wordmark-alt",
@@ -10437,6 +10440,9 @@
     "policy-DownloadDirectory",
     "policy-EnableTrackingProtection",
     "policy-EncryptedMediaExtensions",
+    "policy-ExtensionInstallAllowlist",
+    "policy-ExtensionInstallBlocklist",
+    "policy-ExtensionInstallForcelist",
     "policy-Extensions",
     "policy-ExtensionSettings",
     "policy-ExtensionUpdate",
