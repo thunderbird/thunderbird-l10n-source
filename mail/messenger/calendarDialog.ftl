@@ -124,6 +124,7 @@ calendar-dialog-join-meeting-row-icon =
 calendar-dialog-attachments-row-icon =
     .alt = Attachments
 calendar-dialog-attachments-label = Attachments
+calendar-event-add-attachment = Add attachments
 calendar-dialog-attachment-link-icon =
     .alt = Linked attachment
 calendar-dialog-attachments-expand-icon =
