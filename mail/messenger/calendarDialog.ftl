@@ -155,9 +155,13 @@ calendar-event-create-edit-save-button = Save
 calendar-event-calendar-selector =
     .aria-label = Calendar
 calendar-event-save = Save
+# The status element announces Save and Delete progress and errors to screen readers.
 calendar-event-saving = Saving…
 calendar-event-save-failed = The event could not be saved. Try again.
 calendar-event-calendar-unavailable = This calendar does not accept new events. Select another calendar and try again.
+calendar-event-deleting = Deleting…
+calendar-event-delete-failed = The event could not be deleted. Try again.
+calendar-event-delete-unavailable = The event could not be loaded. It may have been removed, or its calendar may be unavailable.
 # The status element announces Save progress and errors to screen readers.
 # Keep this message empty to clear the previous status text when Save is idle.
 calendar-event-save-idle = { "" }
