@@ -26,6 +26,13 @@ calendar-dialog-back-button =
     .aria-label = Back
     .title = Back
 calendar-event-create-edit-dialog-back-button = Back
+calendar-event-discard-title = Unsaved changes
+calendar-event-discard-description = You have made the following changes to this event:
+calendar-event-discard-changes = Discard changes
+# Labels for sections listed in the unsaved changes confirmation.
+calendar-event-dirty-section-availability = Availability
+calendar-event-dirty-section-calendar = Calendar
+calendar-event-dirty-section-title = Title
 calendar-dialog-date-row-icon =
     .alt = Date and time
 calendar-dialog-date-row-recurring-icon =
@@ -85,6 +92,30 @@ calendar-dialog-more-categories =
 calendar-dialog-delete-reminder-button =
     .alt = Delete Reminder
 calendar-dialog-add-reminder-button = Add reminder
+calendar-dialog-reminders-label = Reminders
+calendar-dialog-reminder-controls =
+    .aria-label = Reminder
+calendar-dialog-reminder-amount =
+    .aria-label = Reminder offset
+calendar-dialog-reminder-custom-amount = Custom…
+calendar-dialog-reminder-unit =
+    .aria-label = Reminder time unit
+calendar-dialog-reminder-unit-seconds = Seconds
+calendar-dialog-reminder-unit-minutes = Minutes
+calendar-dialog-reminder-unit-hours = Hours
+calendar-dialog-reminder-unit-days = Days
+calendar-dialog-reminder-unit-weeks = Weeks
+calendar-dialog-reminder-timing =
+    .aria-label = Reminder timing
+calendar-dialog-reminder-before-start = Before the event starts
+calendar-dialog-reminder-after-start = After the event starts
+calendar-dialog-reminder-before-end = Before the event ends
+calendar-dialog-reminder-after-end = After the event ends
+calendar-dialog-reminder-summary =
+    .title = Edit reminder
+calendar-dialog-remove-reminder =
+    .aria-label = Remove reminder
+calendar-dialog-reminder-unsupported = This reminder type is unavailable in the selected calendar.
 calendar-dialog-reminder-select =
     .aria-label = Select new reminder duration
 calendar-dialog-save-reminder-button = Save
@@ -159,6 +190,8 @@ calendar-event-save = Save
 calendar-event-saving = Saving…
 calendar-event-save-failed = The event could not be saved. Try again.
 calendar-event-calendar-unavailable = This calendar does not accept new events. Select another calendar and try again.
+calendar-event-reminder-action-unsupported = Could not move the event. Remove the reminders that the destination calendar does not support, or select another calendar.
+calendar-event-reminder-limit-exceeded = Could not move the event. The destination calendar allows fewer reminders. Remove reminders or select another calendar.
 calendar-event-deleting = Deleting…
 calendar-event-delete-failed = The event could not be deleted. Try again.
 calendar-event-delete-unavailable = The event could not be loaded. It may have been removed, or its calendar may be unavailable.
@@ -446,6 +479,7 @@ calendar-event-guests-invited =
        *[other] { $count } guests invited
     }
 calendar-event-create-edit-location-label = Location
+calendar-event-conference-join-details = Ways to join
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
